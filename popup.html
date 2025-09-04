@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quick Summarizer</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div id="app">
+      <h1>Quick Summarizer</h1>
+      <p class="muted">Summarize the current tab's main content.</p>
+      
+      <label for="subject" class="muted">Highlight subject/topic (optional):</label>
+      <input id="subject" type="text" placeholder="e.g. AI, climate, etc." class="subject-input" />
+
+      <button id="summarizeBtn">Summarize Page</button>
+
+      <div id="status"></div>
+      <div id="output"></div>
+
+      <div class="row">
+        <a href="#" id="openOptions">Settings</a>
+        <span class="spacer"></span>
+        <a href="https://chrome://extensions" target="_blank" rel="noopener noreferrer">Manage</a>
+      </div>
+    </div>
+    <script src="popup.js"></script>
+  </body>
+</html>
